@@ -1,4 +1,4 @@
-Remove containers ([Source](http://anandmanisankar.com/posts/docker-container-nginx-node-redis-example/)):  
+Run Redis Container([Source](http://anandmanisankar.com/posts/docker-container-nginx-node-redis-example/)):  
 ``docker run -d --name redis -p 6379:6379 redis ``
     
 
